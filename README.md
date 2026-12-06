@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Code+se+katruken.+Build+pannitu+iruken.;Python+%7C+JavaScript+%7C+Web+Apps;Zero-la+irundhu+top-tier+company+varaikum" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Code+se+katruken.+Build+pannitu+iruken.;Python+%7C+JavaScript+%7C+Web+Apps;Zero-la+irundhu+top-tier+company+varaikum" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=22d3ee" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=a78bfa" alt="Profile views" />
   <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-9-22d3ee?style=flat-square&logo=github" alt="Repositories" /></a>
   <img src="https://img.shields.io/badge/Focus-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Focus Python" />
   <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-a78bfa?style=flat-square" alt="Goal" />
@@ -71,12 +71,12 @@
 ## 🌟 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/AshikAR-sys/-madrasa-management-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=-madrasa-management-website&theme=tokyonight&hide_border=true" alt="Noor Madrasa" /></a>
-  <a href="https://github.com/AshikAR-sys/Helpdesk-and-customer-support-Ticketing-SaaS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=Helpdesk-and-customer-support-Ticketing-SaaS&theme=tokyonight&hide_border=true" alt="Helpdesk SaaS" /></a>
+  <a href="https://github.com/AshikAR-sys/-madrasa-management-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=-madrasa-management-website&theme=midnight-purple&hide_border=true" alt="Noor Madrasa" /></a>
+  <a href="https://github.com/AshikAR-sys/Helpdesk-and-customer-support-Ticketing-SaaS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=Helpdesk-and-customer-support-Ticketing-SaaS&theme=midnight-purple&hide_border=true" alt="Helpdesk SaaS" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/AshikAR-sys/CareQueue"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=CareQueue&theme=tokyonight&hide_border=true" alt="CareQueue" /></a>
-  <a href="https://github.com/AshikAR-sys/Expense-Tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=Expense-Tracker&theme=tokyonight&hide_border=true" alt="Expense Tracker" /></a>
+  <a href="https://github.com/AshikAR-sys/CareQueue"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=CareQueue&theme=midnight-purple&hide_border=true" alt="CareQueue" /></a>
+  <a href="https://github.com/AshikAR-sys/Expense-Tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=Expense-Tracker&theme=midnight-purple&hide_border=true" alt="Expense Tracker" /></a>
 </p>
 
 ### 🕌 Noor Madrasa — Live Project
@@ -105,20 +105,20 @@ A full madrasa management website — admin / tutor / student / parent logins, a
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&theme=tokyonight&hide_border=true&title_color=22D3EE&icon_color=22D3EE&rank_icon=github" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&theme=tokyonight&hide_border=true&title_color=22D3EE" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&theme=midnight-purple&hide_border=true&title_color=A78BFA&icon_color=A78BFA&rank_icon=github" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&theme=midnight-purple&hide_border=true&title_color=A78BFA" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshikAR-sys&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshikAR-sys&theme=midnight-purple&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AshikAR-sys&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=AshikAR-sys&theme=midnight-purple&no-frame=true&row=1&column=6" alt="Trophies" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshikAR-sys&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshikAR-sys&theme=midnight-purple&hide_border=true" alt="Activity graph" width="100%" />
 </p>
 
 ---
@@ -127,7 +127,7 @@ A full madrasa management website — admin / tutor / student / parent logins, a
 
 <p align="center">
   <a href="mailto:ashik14250@gmail.com"><img src="https://img.shields.io/badge/Email-ashik14250%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-22D3EE?style=for-the-badge" alt="Live project" /></a>
+  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-A78BFA?style=for-the-badge" alt="Live project" /></a>
 </p>
 
 <p align="center"><i>Zero-la start panni, oru naal top-tier company. 🚀</i></p>
