@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-ocean-real.webp" alt="Ashik Rasool" width="100%" />
+  <img src="assets/banner-ocean-animated.gif" alt="Ashik Rasool" width="100%" />
 </p>
 
 <p align="center">
