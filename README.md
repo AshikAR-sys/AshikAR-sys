@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;From+zero+to+a+top-tier+company" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;From+zero+to+a+top-tier+company" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=a78bfa" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=38bdf8" alt="Profile views" />
   <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-9-22d3ee?style=flat-square&logo=github" alt="Repositories" /></a>
   <img src="https://img.shields.io/badge/Focus-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Focus Python" />
-  <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-a78bfa?style=flat-square" alt="Goal" />
+  <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-38bdf8?style=flat-square" alt="Goal" />
 </p>
 
 ---
@@ -136,8 +136,8 @@ Track daily expenses, simply.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&theme=tokyonight&hide_border=true&title_color=A78BFA&icon_color=A78BFA&rank_icon=github" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&theme=tokyonight&hide_border=true&title_color=A78BFA" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8&rank_icon=github" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -158,7 +158,7 @@ Track daily expenses, simply.
 
 <p align="center">
   <a href="mailto:ashik14250@gmail.com"><img src="https://img.shields.io/badge/Email-ashik14250%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-A78BFA?style=for-the-badge" alt="Live project" /></a>
+  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-38BDF8?style=for-the-badge" alt="Live project" /></a>
 </p>
 
 <p align="center"><i>Started from zero — one day, a top-tier company. 🚀</i></p>
