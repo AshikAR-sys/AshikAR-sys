@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/><stop offset="50%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <style>
+      .m { animation: mv 3s linear infinite; }
+      @keyframes mv { from { transform: translateX(0); } to { transform: translateX(60px); } }
+    </style>
+  </defs>
+  <g class="m">
+    <circle cx="20" cy="30" r="7" fill="url(#g)"/><circle cx="80" cy="30" r="7" fill="url(#g)"/><circle cx="140" cy="30" r="7" fill="url(#g)"/><circle cx="200" cy="30" r="7" fill="url(#g)"/><circle cx="260" cy="30" r="7" fill="url(#g)"/><circle cx="320" cy="30" r="7" fill="url(#g)"/><circle cx="380" cy="30" r="7" fill="url(#g)"/><circle cx="440" cy="30" r="7" fill="url(#g)"/><circle cx="500" cy="30" r="7" fill="url(#g)"/><circle cx="560" cy="30" r="7" fill="url(#g)"/><circle cx="620" cy="30" r="7" fill="url(#g)"/><circle cx="680" cy="30" r="7" fill="url(#g)"/><circle cx="740" cy="30" r="7" fill="url(#g)"/><circle cx="800" cy="30" r="7" fill="url(#g)"/><circle cx="860" cy="30" r="7" fill="url(#g)"/><circle cx="920" cy="30" r="7" fill="url(#g)"/><circle cx="980" cy="30" r="7" fill="url(#g)"/><circle cx="1040" cy="30" r="7" fill="url(#g)"/><circle cx="1100" cy="30" r="7" fill="url(#g)"/><circle cx="1160" cy="30" r="7" fill="url(#g)"/>
+  </g>
+</svg>
