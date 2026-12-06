@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60">
+  <defs>
+    <style>
+      .w { animation: wv 5s linear infinite; }
+      @keyframes wv { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+    </style>
+  </defs>
+  <g class="w">
+    <path d="M0 30 Q 75 10 150 30 T 300 30 T 450 30 T 600 30 T 750 30 T 900 30 T 1050 30 T 1200 30 T 1350 30 T 1500 30 T 1650 30 T 1800 30" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 45 Q 75 28 150 45 T 300 45 T 450 45 T 600 45 T 750 45 T 900 45 T 1050 45 T 1200 45 T 1350 45 T 1500 45 T 1650 45 T 1800 45" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>
