@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/banner-ocean.svg" alt="Ashik Rasool" width="100%" />
-</p>
-
-<p align="center">
-  <img src="assets/divider-ocean.svg" alt="" width="100%" />
+  <img src="assets/banner-ocean-real.webp" alt="Ashik Rasool" width="100%" />
 </p>
 
 <p align="center">
