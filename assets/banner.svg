@@ -1,48 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#06231c"/>
-      <stop offset="55%" stop-color="#0b3d2e"/>
-      <stop offset="100%" stop-color="#04120d"/>
+      <stop offset="0%" stop-color="#050510"/>
+      <stop offset="50%" stop-color="#0d0b2e"/>
+      <stop offset="100%" stop-color="#12002e"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#d4af37"/>
-      <stop offset="50%" stop-color="#f5d76e"/>
-      <stop offset="100%" stop-color="#d4af37"/>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="45%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
     </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
     <style>
-      .twinkle { animation: tw 2.4s ease-in-out infinite; }
-      .twinkle2 { animation: tw 3.1s ease-in-out infinite; animation-delay: .8s; }
-      .twinkle3 { animation: tw 2s ease-in-out infinite; animation-delay: 1.4s; }
-      @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
-      .spin { transform-origin: 1010px 160px; animation: rot 60s linear infinite; }
-      @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-      .shimmer { animation: shim 3.5s linear infinite; }
-      @keyframes shim { 0% { opacity: .75; } 50% { opacity: 1; } 100% { opacity: .75; } }
+      .float1 { animation: f1 7s ease-in-out infinite; }
+      .float2 { animation: f2 9s ease-in-out infinite; }
+      .float3 { animation: f3 8s ease-in-out infinite; }
+      @keyframes f1 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(60px,-30px); } }
+      @keyframes f2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-50px,25px); } }
+      @keyframes f3 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(40px,30px); } }
+      .tw { animation: tw 2.2s ease-in-out infinite; }
+      .tw2 { animation: tw 3s ease-in-out infinite; animation-delay: .9s; }
+      @keyframes tw { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+      .glow { animation: gl 3s ease-in-out infinite; }
+      @keyframes gl { 0%,100% { opacity: .85; } 50% { opacity: 1; } }
+      .dash { stroke-dasharray: 6 8; animation: mv 1.6s linear infinite; }
+      @keyframes mv { to { stroke-dashoffset: -28; } }
     </style>
   </defs>
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <g fill="#f5d76e">
-    <circle class="twinkle" cx="80" cy="60" r="3"/>
-    <circle class="twinkle2" cx="220" cy="110" r="2"/>
-    <circle class="twinkle3" cx="420" cy="50" r="3"/>
-    <circle class="twinkle" cx="620" cy="80" r="2"/>
-    <circle class="twinkle2" cx="760" cy="40" r="3"/>
-    <circle class="twinkle3" cx="180" cy="250" r="2"/>
-    <circle class="twinkle" cx="520" cy="270" r="3"/>
-    <circle class="twinkle2" cx="880" cy="270" r="2"/>
-    <circle class="twinkle3" cx="1120" cy="60" r="3"/>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <g opacity="0.5" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="1200" y2="90"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="200" y1="0" x2="200" y2="360"/><line x1="500" y1="0" x2="500" y2="360"/><line x1="800" y1="0" x2="800" y2="360"/><line x1="1100" y1="0" x2="1100" y2="360"/>
   </g>
-  <g class="spin" fill="none" stroke="#d4af37" stroke-width="2" opacity="0.55">
-    <polygon points="1010,60 1035,135 1110,160 1035,185 1010,260 985,185 910,160 985,135"/>
-    <polygon points="1010,95 1025,145 1075,160 1025,175 1010,225 995,175 945,160 995,145"/>
-    <circle cx="1010" cy="160" r="78"/>
-    <circle cx="1010" cy="160" r="45"/>
+  <circle class="float1" cx="220" cy="120" r="150" fill="url(#orb1)"/>
+  <circle class="float2" cx="980" cy="90" r="160" fill="url(#orb2)"/>
+  <circle class="float3" cx="650" cy="280" r="170" fill="url(#orb3)"/>
+  <g fill="#ffffff">
+    <circle class="tw" cx="90" cy="50" r="2.5"/><circle class="tw2" cx="330" cy="70" r="2"/><circle class="tw" cx="560" cy="40" r="2.5"/>
+    <circle class="tw2" cx="760" cy="60" r="2"/><circle class="tw" cx="1060" cy="45" r="2.5"/><circle class="tw2" cx="1140" cy="200" r="2"/>
+    <circle class="tw" cx="60" cy="280" r="2"/><circle class="tw2" cx="420" cy="310" r="2.5"/><circle class="tw" cx="900" cy="310" r="2"/>
   </g>
-  <g class="shimmer">
-    <text x="60" y="150" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="url(#gold)">Ashik Rasool</text>
-    <text x="62" y="200" font-family="Arial, sans-serif" font-size="26" fill="#e8f5ee">Python Developer in the making &#8226; Building real products</text>
-    <text x="62" y="245" font-family="Arial, sans-serif" font-size="20" fill="#b8d8c8">College student &#8226; Graduating Mar / Apr 2028 &#8226; Aiming for a top-tier company</text>
+  <text x="70" y="70" font-family="monospace" font-size="30" fill="#22d3ee" opacity="0.9">&lt;/&gt;</text>
+  <text x="1080" y="320" font-family="monospace" font-size="30" fill="#f472b6" opacity="0.9">{ }</text>
+  <g class="glow">
+    <text x="600" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="900" letter-spacing="2" fill="url(#title)">ASHIK RASOOL</text>
+    <text x="600" y="210" text-anchor="middle" font-family="monospace" font-size="26" fill="#e0e7ff">python &#8226; javascript &#8226; web &#8226; real products</text>
+    <text x="600" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#c4b5fd">College student &#8226; Graduating 2028 &#8226; Aiming for a top-tier company</text>
   </g>
-  <rect x="60" y="275" width="220" height="6" rx="3" fill="#d4af37"/>
+  <line class="dash" x1="180" y1="295" x2="1020" y2="295" stroke="url(#title)" stroke-width="3"/>
+  <circle cx="180" cy="295" r="6" fill="#22d3ee"/>
+  <circle cx="1020" cy="295" r="6" fill="#f472b6"/>
 </svg>

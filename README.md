@@ -1,87 +1,133 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ashik Rasool — Python Developer in the making" width="100%" />
+  <img src="assets/banner.svg" alt="Ashik Rasool" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Ashik+%F0%9F%91%8B;Learning+Python%2C+one+day+at+a+time;Building+real+websites+people+use;Madrasa+%7C+E-commerce+%7C+Apps" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Code+se+katruken.+Build+pannitu+iruken.;Python+%7C+JavaScript+%7C+Web+Apps;Zero-la+irundhu+top-tier+company+varaikum" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/AshikAR-sys"><img src="https://img.shields.io/badge/GitHub-AshikAR--sys-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-Building-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML%20%26%20CSS-Websites-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML & CSS" />
+  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=22d3ee" alt="Profile views" />
+  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-9-22d3ee?style=flat-square&logo=github" alt="Repositories" /></a>
+  <img src="https://img.shields.io/badge/Focus-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Focus Python" />
+  <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-a78bfa?style=flat-square" alt="Goal" />
 </p>
 
 ---
 
-## 👋 About Me
+<div align="center">
 
-Hi, I'm **Ashik Rasool** — a college student learning to code from zero and building real products along the way.
+### ⚡ I don't just learn code — I ship it.
 
-- 🎓 College student — graduating **March / April 2028**
-- 🐍 Learning **Python** every day, ~30 minutes a day, from the very basics
-- 🎯 Goal: the skills for a **top-tier company**
-- 🛠️ I learn by building — websites and apps people actually use
-- 📍 India
+</div>
 
----
+<table>
+<tr>
+<td>
 
-## 🚀 Featured Project
+**🎓 Who am I?**
+- College student, graduating **Mar / Apr 2028**
+- Learning **Python from zero** — daily, ~30 min a day
+- Building websites & apps people actually use
 
-### 🕌 Noor Madrasa — Madrasa Management Website
-A full management website for a madrasa — admin / tutor / student / parent logins, students, attendance, timetable, homework & fees, and data synced across devices with Supabase.
+**🎯 Where am I going?**
+- Top-tier company skills, one day at a time
+- Real projects > certificates
 
-- 🔗 **Live:** https://noor-madrasa.vercel.app/
-- 💻 **Repo:** [AshikAR-sys/-madrasa-management-website](https://github.com/AshikAR-sys/-madrasa-management-website)
+</td>
+<td>
 
----
+**🔥 Right now**
+- 🐍 Python — daily practice
+- 🕌 Noor Madrasa site — live, real users
+- 🌐 Web — HTML, CSS, JavaScript
 
-## 📂 My Projects
+**💡 My rule**
+> *"Start small, build every day."*
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Noor Madrasa](https://github.com/AshikAR-sys/-madrasa-management-website) | Full madrasa management website — logins, attendance, homework, fees, synced data | HTML, CSS, JS, Supabase |
-| [Helpdesk & Customer Support Ticketing SaaS](https://github.com/AshikAR-sys/Helpdesk-and-customer-support-Ticketing-SaaS) | Capstone project — helpdesk ticketing system | Python, JavaScript |
-| [CareQueue](https://github.com/AshikAR-sys/CareQueue) | Queue management app | JavaScript |
-| [Hospital Queue Management System](https://github.com/AshikAR-sys/Hospital-Queue-Management-System) | Hospital queue management | CSS, JavaScript |
-| [Expense Tracker](https://github.com/AshikAR-sys/Expense-Tracker) | Track daily expenses | Python |
-| [Bank Management System](https://github.com/AshikAR-sys/bank-management-system) | Bank account management | Python |
-| [AIRINTEL-AR](https://github.com/AshikAR-sys/AIRINTEL-AR) | Python project | Python |
-| [AR Cafe Spot](https://github.com/AshikAR-sys/AR-Cafe-Spot) | Specialty coffee house website — menu, prices, table booking | HTML |
-| [My First ECOM Website](https://github.com/AshikAR-sys/my-first-ECOM-website) | My first e-commerce website | HTML, JavaScript |
+</td>
+</tr>
+</table>
 
 ---
 
-## 🧰 Skills
+## 🧰 My Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,supabase,vercel,github,vscode,git&theme=dark" alt="Tech stack" />
 </p>
 
-**Learning now:** Python (daily) · **Building with:** HTML, CSS, JavaScript · **Deploying on:** GitHub Pages & Vercel
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+---
+
+## 🌟 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/AshikAR-sys/-madrasa-management-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=-madrasa-management-website&theme=tokyonight&hide_border=true" alt="Noor Madrasa" /></a>
+  <a href="https://github.com/AshikAR-sys/Helpdesk-and-customer-support-Ticketing-SaaS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=Helpdesk-and-customer-support-Ticketing-SaaS&theme=tokyonight&hide_border=true" alt="Helpdesk SaaS" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/AshikAR-sys/CareQueue"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=CareQueue&theme=tokyonight&hide_border=true" alt="CareQueue" /></a>
+  <a href="https://github.com/AshikAR-sys/Expense-Tracker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AshikAR-sys&repo=Expense-Tracker&theme=tokyonight&hide_border=true" alt="Expense Tracker" /></a>
+</p>
+
+### 🕌 Noor Madrasa — Live Project
+A full madrasa management website — admin / tutor / student / parent logins, attendance, homework & fees, synced across devices.
+
+🔗 **Live:** https://noor-madrasa.vercel.app/
+
+---
+
+## 📂 All Projects
+
+| Project | What it is |
+|---|---|
+| [Noor Madrasa](https://github.com/AshikAR-sys/-madrasa-management-website) | Full madrasa management website — live on Vercel |
+| [Helpdesk Ticketing SaaS](https://github.com/AshikAR-sys/Helpdesk-and-customer-support-Ticketing-SaaS) | Capstone — helpdesk & customer support ticketing |
+| [CareQueue](https://github.com/AshikAR-sys/CareQueue) | Queue management app |
+| [Hospital Queue Management](https://github.com/AshikAR-sys/Hospital-Queue-Management-System) | Hospital queue management system |
+| [Expense Tracker](https://github.com/AshikAR-sys/Expense-Tracker) | Daily expense tracker — Python |
+| [Bank Management System](https://github.com/AshikAR-sys/bank-management-system) | Bank account management — Python |
+| [AIRINTEL-AR](https://github.com/AshikAR-sys/AIRINTEL-AR) | Python project |
+| [AR Cafe Spot](https://github.com/AshikAR-sys/AR-Cafe-Spot) | Coffee house website — menu, prices, table booking |
+| [My First ECOM Website](https://github.com/AshikAR-sys/my-first-ECOM-website) | My first e-commerce website |
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&theme=dark&hide_border=true&title_color=D4AF37&icon_color=D4AF37" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&theme=dark&hide_border=true&title_color=D4AF37" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&theme=tokyonight&hide_border=true&title_color=22D3EE&icon_color=22D3EE&rank_icon=github" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&theme=tokyonight&hide_border=true&title_color=22D3EE" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshikAR-sys&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AshikAR-sys&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshikAR-sys&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%" />
 </p>
 
 ---
 
-## 📫 Reach Me
+## 📫 Connect With Me
 
-- ✉️ **Email:** ashik14250@gmail.com
-- 🌐 **Live project:** https://noor-madrasa.vercel.app/
+<p align="center">
+  <a href="mailto:ashik14250@gmail.com"><img src="https://img.shields.io/badge/Email-ashik14250%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-22D3EE?style=for-the-badge" alt="Live project" /></a>
+</p>
 
-> *"Start small, build every day."* 🌱
+<p align="center"><i>Zero-la start panni, oru naal top-tier company. 🚀</i></p>
