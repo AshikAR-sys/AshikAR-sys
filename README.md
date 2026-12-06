@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Code+se+katruken.+Build+pannitu+iruken.;Python+%7C+JavaScript+%7C+Web+Apps;Zero-la+irundhu+top-tier+company+varaikum" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;From+zero+to+a+top-tier+company" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -161,4 +161,4 @@ Track daily expenses, simply.
   <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-A78BFA?style=for-the-badge" alt="Live project" /></a>
 </p>
 
-<p align="center"><i>Zero-la start panni, oru naal top-tier company. 🚀</i></p>
+<p align="center"><i>Started from zero — one day, a top-tier company. 🚀</i></p>
