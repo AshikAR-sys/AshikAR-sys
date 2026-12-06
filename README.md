@@ -1,57 +1,35 @@
 <p align="center">
-  <img src="assets/banner-ocean-animated.gif" alt="Ashik Rasool" width="100%" />
+  <img src="assets/banner-redgold-animated.gif" alt="Ashik Rasool" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;From+zero+to+a+top-tier+company" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=EF4444&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;From+zero+to+a+top-tier+company" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=38bdf8" alt="Profile views" />
-  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-9-22d3ee?style=flat-square&logo=github" alt="Repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=EF4444" alt="Profile views" />
+  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-9-EF4444?style=flat-square&logo=github" alt="Repositories" /></a>
   <img src="https://img.shields.io/badge/Focus-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Focus Python" />
-  <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-38bdf8?style=flat-square" alt="Goal" />
+  <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-F59E0B?style=flat-square" alt="Goal" />
 </p>
 
 ---
 
-<div align="center">
+```bash
+$ whoami
+> Ashik Rasool | Python Developer in the making
 
-### ⚡ I don't just learn code — I ship it.
-
-</div>
-
-<table>
-<tr>
-<td>
-
-**🎓 Who am I?**
-- College student, graduating **Mar / Apr 2028**
-- Learning **Python from zero** — daily, ~30 min a day
-- Building websites & apps people actually use
-
-**🎯 Where am I going?**
-- Top-tier company skills, one day at a time
-- Real projects > certificates
-
-</td>
-<td>
-
-**🔥 Right now**
-- 🐍 Python — daily practice
-- 🕌 Noor Madrasa site — live, real users
-- 🌐 Web — HTML, CSS, JavaScript
-
-**💡 My rule**
-> *"Start small, build every day."*
-
-</td>
-</tr>
-</table>
+$ cat about-me.txt
+> College student, graduating Mar / Apr 2028
+> Learning Python from zero — daily, ~30 min a day
+> Building websites & apps people actually use
+> Goal: the skills for a top-tier company
+> Rule: Start small, build every day.
+```
 
 ---
 
-## 🧰 My Stack
+## 💻 $ ./my-stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,supabase,vercel,github,vscode,git&theme=dark" alt="Tech stack" />
@@ -68,7 +46,7 @@
 
 ---
 
-## 🌟 Featured Projects
+## 🌟 $ ls -1 ./featured-projects/
 
 <table>
 <tr>
@@ -113,7 +91,7 @@ Track daily expenses, simply.
 
 ---
 
-## 📂 All Projects
+## 📂 $ ls ./projects/
 
 | Project | What it is |
 |---|---|
@@ -129,32 +107,33 @@ Track daily expenses, simply.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 $ gh stats --user=AshikAR-sys
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8&rank_icon=github" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&bg_color=0d1117&title_color=EF4444&icon_color=F59E0B&text_color=ffffff&border_color=EF4444&rank_icon=github" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&bg_color=0d1117&title_color=EF4444&text_color=ffffff&border_color=EF4444" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshikAR-sys&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshikAR-sys&background=0d1117&border=EF4444&stroke=EF4444&ring=EF4444&fire=F59E0B&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=EF4444&sideLabels=ffffff&dates=9ca3af" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AshikAR-sys&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=AshikAR-sys&theme=radical&no-frame=true&row=1&column=6" alt="Trophies" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshikAR-sys&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshikAR-sys&bg_color=0d1117&color=EF4444&line=F59E0B&point=EF4444&hide_border=true" alt="Activity graph" width="100%" />
 </p>
 
 ---
 
-## 📫 Connect With Me
+## 📫 $ cat contact.info
 
 <p align="center">
-  <a href="mailto:ashik14250@gmail.com"><img src="https://img.shields.io/badge/Email-ashik14250%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-38BDF8?style=for-the-badge" alt="Live project" /></a>
+  <a href="mailto:ashik14250@gmail.com"><img src="https://img.shields.io/badge/Email-ashik14250%40gmail.com-EF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-F59E0B?style=for-the-badge" alt="Live project" /></a>
 </p>
 
+<p align="center"><i>[ Hack the planet • Build • Learn • Repeat ]</i></p>
 <p align="center"><i>Started from zero — one day, a top-tier company. 🚀</i></p>
