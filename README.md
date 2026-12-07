@@ -133,6 +133,7 @@ Track daily expenses, simply.
 <p align="center">
   <a href="mailto:ashik14250@gmail.com"><img src="https://img.shields.io/badge/Email-ashik14250%40gmail.com-EF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-F59E0B?style=for-the-badge" alt="Live project" /></a>
+  <a href="https://ashikar-sys.github.io/"><img src="https://img.shields.io/badge/Portfolio-ashikar--sys.github.io-EF4444?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center"><i>[ Hack the planet • Build • Learn • Repeat ]</i></p>
