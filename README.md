@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://ashikar-sys.github.io/"><img src="assets/portfolio-play.webp" alt="▶ Watch My Portfolio — click to watch the intro" width="100%" /></a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=EF4444&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;From+zero+to+a+top-tier+company" alt="Typing animation" />
 </p>
 
