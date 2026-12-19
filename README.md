@@ -66,6 +66,18 @@ My own free music app — legal free songs + official YouTube player in one plac
 </td>
 <td width="50%">
 
+### 🤖 [Azii AI](https://ash-ai-eta.vercel.app)
+My own cloud AI assistant — conversations, research, coding and creative work in a workspace I can make my own. Fully free, no paid fallback.
+<br><br>
+🔗 **Live:** https://ash-ai-eta.vercel.app
+<br>
+`JavaScript` `Node.js` `Supabase` `Vercel`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 ### 🕌 [Noor Madrasa](https://github.com/AshikAR-sys/-madrasa-management-website)
 Full madrasa management website — admin / tutor / student / parent logins, attendance, homework & fees, synced across devices.
 <br><br>
@@ -112,6 +124,7 @@ Track daily expenses, simply.
 | Project | What it is |
 |---|---|
 | [Azii Music](https://github.com/AshikAR-sys/azii-music) | My own free music app — live on Vercel |
+| [Azii AI](https://ash-ai-eta.vercel.app) | My own cloud AI assistant — fully free, live on Vercel |
 | [Noor Madrasa](https://github.com/AshikAR-sys/-madrasa-management-website) | Full madrasa management website — live on Vercel |
 | [Helpdesk Ticketing SaaS](https://github.com/AshikAR-sys/Helpdesk-and-customer-support-Ticketing-SaaS) | Capstone — helpdesk & customer support ticketing |
 | [CareQueue](https://github.com/AshikAR-sys/CareQueue) | Queue management app |
