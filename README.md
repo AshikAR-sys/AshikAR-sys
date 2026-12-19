@@ -1,27 +1,27 @@
 <p align="center">
-  <img src="assets/banner-redgold-animated.gif" alt="Ashik Rasool" width="100%" />
+  <img src="assets/banner-navy-cyan-animated.gif" alt="Ashik Rasool" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://ashikar-sys.github.io/"><img src="assets/portfolio-play.webp" alt="▶ Watch My Portfolio — click to watch the intro" width="100%" /></a>
+  <a href="https://ashikar-sys.github.io/"><img src="assets/portfolio-play-navy.webp" alt="▶ Watch My Portfolio — click to watch the intro" width="100%" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=EF4444&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;Azii+Music+%26+Azii+AI+are+live;From+zero+to+a+top-tier+company" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;Azii+Music+%26+Azii+AI+are+live;From+zero+to+a+top-tier+company" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=EF4444" alt="Profile views" />
-  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-11-EF4444?style=flat-square&logo=github" alt="Repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=22D3EE" alt="Profile views" />
+  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-11-22D3EE?style=flat-square&logo=github" alt="Repositories" /></a>
   <img src="https://img.shields.io/badge/Focus-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Focus Python" />
-  <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-F59E0B?style=flat-square" alt="Goal" />
+  <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-38BDF8?style=flat-square" alt="Goal" />
 </p>
 
 <p align="center">
-  <a href="https://ashik-free-music-ashik-177a.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8E%B5_Azii_Music-Live-EF4444?style=for-the-badge" alt="Azii Music live" /></a>
-  <a href="https://ash-ai-eta.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%A4%96_Azii_AI-Live-F59E0B?style=for-the-badge" alt="Azii AI live" /></a>
-  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%95%8C_Noor_Madrasa-Live-EF4444?style=for-the-badge" alt="Noor Madrasa live" /></a>
-  <a href="https://ashikar-sys.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8E%AC_Portfolio-Watch-F59E0B?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://ashik-free-music-ashik-177a.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8E%B5_Azii_Music-Live-22D3EE?style=for-the-badge" alt="Azii Music live" /></a>
+  <a href="https://ash-ai-eta.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%A4%96_Azii_AI-Live-38BDF8?style=for-the-badge" alt="Azii AI live" /></a>
+  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%95%8C_Noor_Madrasa-Live-22D3EE?style=for-the-badge" alt="Noor Madrasa live" /></a>
+  <a href="https://ashikar-sys.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8E%AC_Portfolio-Watch-38BDF8?style=for-the-badge" alt="Portfolio" /></a>
 </p>
 
 ---
@@ -148,12 +148,12 @@ Track daily expenses, simply.
 ## 📊 $ gh stats --user=AshikAR-sys
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&bg_color=0d1117&title_color=EF4444&icon_color=F59E0B&text_color=ffffff&border_color=EF4444&rank_icon=github" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&bg_color=0d1117&title_color=EF4444&text_color=ffffff&border_color=EF4444" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AshikAR-sys&show_icons=true&bg_color=0d1117&title_color=22D3EE&icon_color=38BDF8&text_color=ffffff&border_color=22D3EE&rank_icon=github" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshikAR-sys&layout=compact&bg_color=0d1117&title_color=22D3EE&text_color=ffffff&border_color=22D3EE" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshikAR-sys&background=0d1117&border=EF4444&stroke=EF4444&ring=EF4444&fire=F59E0B&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=EF4444&sideLabels=ffffff&dates=9ca3af" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AshikAR-sys&background=0d1117&border=22D3EE&stroke=22D3EE&ring=22D3EE&fire=38BDF8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22D3EE&sideLabels=ffffff&dates=9ca3af" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -161,7 +161,7 @@ Track daily expenses, simply.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshikAR-sys&bg_color=0d1117&color=EF4444&line=F59E0B&point=EF4444&hide_border=true" alt="Activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshikAR-sys&bg_color=0d1117&color=22D3EE&line=38BDF8&point=22D3EE&hide_border=true" alt="Activity graph" width="100%" />
 </p>
 
 ---
@@ -169,9 +169,9 @@ Track daily expenses, simply.
 ## 📫 $ cat contact.info
 
 <p align="center">
-  <a href="mailto:ashik14250@gmail.com"><img src="https://img.shields.io/badge/Email-ashik14250%40gmail.com-EF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-F59E0B?style=for-the-badge" alt="Live project" /></a>
-  <a href="https://ashikar-sys.github.io/"><img src="https://img.shields.io/badge/Portfolio-ashikar--sys.github.io-EF4444?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:ashik14250@gmail.com"><img src="https://img.shields.io/badge/Email-ashik14250%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-Noor%20Madrasa-38BDF8?style=for-the-badge" alt="Live project" /></a>
+  <a href="https://ashikar-sys.github.io/"><img src="https://img.shields.io/badge/Portfolio-ashikar--sys.github.io-22D3EE?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 <p align="center"><i>[ Hack the planet • Build • Learn • Repeat ]</i></p>
