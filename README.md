@@ -7,14 +7,21 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=EF4444&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;From+zero+to+a+top-tier+company" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=EF4444&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I%27m+Ashik+Rasool;Learning+Python%2C+one+day+at+a+time;Building+real+products+people+use;Azii+Music+%26+Azii+AI+are+live;From+zero+to+a+top-tier+company" alt="Typing animation" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=EF4444" alt="Profile views" />
-  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-9-EF4444?style=flat-square&logo=github" alt="Repositories" /></a>
+  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-11-EF4444?style=flat-square&logo=github" alt="Repositories" /></a>
   <img src="https://img.shields.io/badge/Focus-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Focus Python" />
   <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-F59E0B?style=flat-square" alt="Goal" />
+</p>
+
+<p align="center">
+  <a href="https://ashik-free-music-ashik-177a.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8E%B5_Azii_Music-Live-EF4444?style=for-the-badge" alt="Azii Music live" /></a>
+  <a href="https://ash-ai-eta.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%A4%96_Azii_AI-Live-F59E0B?style=for-the-badge" alt="Azii AI live" /></a>
+  <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%95%8C_Noor_Madrasa-Live-EF4444?style=for-the-badge" alt="Noor Madrasa live" /></a>
+  <a href="https://ashikar-sys.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8E%AC_Portfolio-Watch-F59E0B?style=for-the-badge" alt="Portfolio" /></a>
 </p>
 
 ---
@@ -27,6 +34,7 @@ $ cat about-me.txt
 > College student, graduating Mar / Apr 2028
 > Learning Python from zero — daily, ~30 min a day
 > Building websites & apps people actually use
+> Live now: Azii Music · Azii AI · Noor Madrasa
 > Goal: the skills for a top-tier company
 > Rule: Start small, build every day.
 ```
