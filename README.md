@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AshikAR-sys&style=flat-square&color=22D3EE" alt="Profile views" />
-  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-11-22D3EE?style=flat-square&logo=github" alt="Repositories" /></a>
+  <a href="https://github.com/AshikAR-sys?tab=repositories"><img src="https://img.shields.io/badge/Repos-12-22D3EE?style=flat-square&logo=github" alt="Repositories" /></a>
   <img src="https://img.shields.io/badge/Focus-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Focus Python" />
   <img src="https://img.shields.io/badge/Goal-Top--tier%20Company-38BDF8?style=flat-square" alt="Goal" />
 </p>
@@ -20,6 +20,7 @@
 <p align="center">
   <a href="https://ashik-free-music-ashik-177a.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8E%B5_Azii_Music-Live-22D3EE?style=for-the-badge" alt="Azii Music live" /></a>
   <a href="https://ash-ai-eta.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%A4%96_Azii_AI-Live-38BDF8?style=for-the-badge" alt="Azii AI live" /></a>
+  <a href="https://azii-jarvis.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%A6%BE_Azii_Jarvis-Live-22D3EE?style=for-the-badge" alt="Azii Jarvis live" /></a>
   <a href="https://noor-madrasa.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%95%8C_Noor_Madrasa-Live-22D3EE?style=for-the-badge" alt="Noor Madrasa live" /></a>
   <a href="https://ashikar-sys.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8E%AC_Portfolio-Watch-38BDF8?style=for-the-badge" alt="Portfolio" /></a>
 </p>
@@ -34,7 +35,7 @@ $ cat about-me.txt
 > College student, graduating Mar / Apr 2028
 > Learning Python from zero — daily, ~30 min a day
 > Building websites & apps people actually use
-> Live now: Azii Music · Azii AI · Noor Madrasa
+> Live now: Azii Music · Azii AI · Azii Jarvis · Noor Madrasa
 > Goal: the skills for a top-tier company
 > Rule: Start small, build every day.
 ```
@@ -94,6 +95,16 @@ Full madrasa management website — admin / tutor / student / parent logins, att
 `HTML` `CSS` `JavaScript` `Supabase`
 
 </td>
+<td width="50%">
+
+### 🦾 [Azii Jarvis](https://github.com/AshikAR-sys/azii-jarvis)
+My own Jarvis-style assistant for phone and laptop — one Tanglish command opens apps, reads the screen, taps, types and scrolls. Fully free, paid models locked out in code.
+<br><br>
+🔗 **Live:** https://azii-jarvis.vercel.app
+<br>
+`HTML` `JavaScript` `Android Accessibility` `ADB`
+
+</td>
 </tr>
 <tr>
 <td width="50%">
@@ -133,6 +144,7 @@ Track daily expenses, simply.
 |---|---|
 | [Azii Music](https://github.com/AshikAR-sys/azii-music) | My own free music app — live on Vercel |
 | [Azii AI](https://ash-ai-eta.vercel.app) | My own cloud AI assistant — fully free, live on Vercel |
+| [Azii Jarvis](https://github.com/AshikAR-sys/azii-jarvis) | Fully free phone + laptop AI assistant — Tanglish voice, one-command control, live on Vercel |
 | [Noor Madrasa](https://github.com/AshikAR-sys/-madrasa-management-website) | Full madrasa management website — live on Vercel |
 | [Helpdesk Ticketing SaaS](https://github.com/AshikAR-sys/Helpdesk-and-customer-support-Ticketing-SaaS) | Capstone — helpdesk & customer support ticketing |
 | [CareQueue](https://github.com/AshikAR-sys/CareQueue) | Queue management app |
